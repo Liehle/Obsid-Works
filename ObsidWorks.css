@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap");
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6b5ce7;
+  border-radius: 3px;
+}
+
+a {
+  cursor: pointer;
+}
+
+.app {
+  font-family: "Outfit", sans-serif;
+}
+
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  padding: 0 3rem;
+  background: rgba(10, 10, 10, 0.97);
+  border-bottom: 1px solid rgba(107, 92, 231, 0.2);
+  backdrop-filter: blur(16px);
+  transition: height 0.3s ease;
+}
+
+.site-nav--scrolled {
+  height: 56px;
+}
+
+.site-nav__logo {
+  width: auto;
+  height: 46px;
+  transition: height 0.3s;
+}
+
+.site-nav--scrolled .site-nav__logo {
+  height: 38px;
+}
+
+.site-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-nav__link {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.site-nav__link:hover {
+  color: #8b7ff0;
+}
+
+.site-nav__cta {
+  padding: 9px 22px;
+  border-radius: 2px;
+  background: #6b5ce7;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.site-nav__cta:hover {
+  background: #8b7ff0;
+  transform: translateY(-1px);
+}
